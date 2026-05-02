@@ -10,6 +10,8 @@ brew install lazydocker
 # https://github.com/jesseduffield/lazygit 
 brew install lazygit
 
+brew install neovim
+
 if [[ "$(uname -s)" == "Darwin" ]]; then
   # https://github.com/anyenv/anyenv
   brew install anyenv
@@ -27,7 +29,6 @@ if [[ "$(uname -s)" == "Darwin" ]]; then
   brew install telnet
   brew install gemini-cli
 
-  brew install neovim
 
   # Apps
 
@@ -49,7 +50,7 @@ if [[ "$(uname -s)" == "Darwin" ]]; then
 
   sh ./sh/link.sh
 
-else
+elif [[ -n "$CODESPACES" ]]; then
   # mount for codespace
   ln -sfn /workspaces/dot-files/nvim ~/.config/nvim
 fi
