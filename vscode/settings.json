@@ -1,0 +1,27 @@
+{
+    "extensions.experimental.affinity": {
+        "asvetliakov.vscode-neovim": 1
+    },
+    "vscode-neovim.useSystemClipboard": true,
+    "workbench.startupEditor": "none",
+    "workbench.editor.enablePreview": true,
+    "workbench.editor.enablePreviewFromQuickOpen": true,
+    "workbench.secondarySideBar.defaultVisibility": "hidden",
+    "editor.minimap.enabled": false,
+    "window.autoDetectColorScheme": true,
+    "window.menuBarVisibility": "classic",
+    "workbench.activityBar.location": "bottom",
+    "workbench.preferredLightColorTheme": "Tokyo Night Storm",
+    "git.autofetch": true,
+    "editor.formatOnSave": true,
+    "terminal.integrated.initialHint": false,
+    "terminal.integrated.sendKeybindingsToShell": false,
+    "chat.mcp.gallery.enabled": true,
+    "chat.unifiedAgentsBar.enabled": true,
+    "chat.editing.confirmEditRequestRemoval": false,
+    "chat.viewSessions.orientation": "stacked",
+    "claudeCode.preferredLocation": "sidebar",
+    "claudeCode.useCtrlEnterToSend": true,
+    "claudeCode.useTerminal": true,
+    "githubPullRequests.createOnPublishBranch": "never"
+}

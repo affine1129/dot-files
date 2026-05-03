@@ -1,6 +1,10 @@
 require("config.lazy")
 require("base")
 require("options")
-require("keymaps")
-require("autocmds")
-require("colorscheme")
+if vim.g.vscode then
+  require("vscode_config")
+else
+  require("keymaps")
+  require("autocmds")
+  require("colorscheme")
+end
